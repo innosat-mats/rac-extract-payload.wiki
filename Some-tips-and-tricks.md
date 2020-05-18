@@ -1,6 +1,6 @@
 Here are some simple tips and tricks when using rac-extract:
 
-Example of simple run:
+## Example of simple run:
 
 rac -output temperature_dependence_test MyArchive1_20200511-205123_20200511-215139.rac 
 
