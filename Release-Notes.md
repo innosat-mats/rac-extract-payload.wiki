@@ -1,5 +1,6 @@
 Template:
-`## 🌟 Features
+```
+## 🌟 Features
 - CCD in file names (#118)
   E.g. a `_5` on filenames for images from CCD5 and adds a image file name column to the CCD.csv
 
